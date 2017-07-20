@@ -19,3 +19,8 @@ mysql> SET PASSWORD = PASSWORD('YourPassword');
 ```
 
 ## Create database in MySQL
+```
+CREATE DATABASE `stockcats`;
+USE `stockcats`;
+charset utf8mb4 collate utf8mb4_unicode_ci;
+```
