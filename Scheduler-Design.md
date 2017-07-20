@@ -6,9 +6,22 @@ Initial → Phase 1 → Phase 2 → Final
 ### Life Cycle:
 Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled → Ingesting → Ingested → Final
 
-* Task Creating: Create new tasks in the first day of each month if not exist.
+* Task Creating: 
+    * Create new tasks in the specific day
+    * The status of task should be ready
+    * Do not create duplicated tasks 
 
-* Task Resuming: Resume to the safe state for later.
+* Task Resuming: 
+    * Check the state in the database
+    * Move to the safe state for each task (For example, we should change the current state to ready if the previous state is crawling)
+    * The safe state is one of the following states: ready, crawled, ingested and final
+
+* Ready:
+    * Move to the next state: crawling
+
+* Crawling:
+    * Crawl stock symbol from web content
+    * Move to the next state: crawled
 
 ## Phase 2: Financial Statement Scheduler
 
