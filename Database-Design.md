@@ -22,5 +22,12 @@ mysql> SET PASSWORD = PASSWORD('YourPassword');
 ```
 CREATE DATABASE `stockcats`;
 USE `stockcats`;
-charset utf8mb4 collate utf8mb4_unicode_ci;
+ALTER DATABASE `stockcats` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+```
+
+Show character set and collation:
+```
+USE `stockcats`;
+show variables like "collation_database";
+show variables like "character_set_database";
 ```
