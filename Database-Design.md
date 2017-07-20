@@ -1,4 +1,4 @@
-### Resources
+## Setup
 
 MySQL Downloads: https://www.mysql.com/downloads/ 
 
@@ -17,3 +17,5 @@ MySQL said: Your password has expired. To log in you must change it using a clie
 $ /usr/local/mysql/bin/mysql -u root -p
 mysql> SET PASSWORD = PASSWORD('YourPassword');
 ```
+
+## Create database in MySQL
