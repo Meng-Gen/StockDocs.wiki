@@ -8,7 +8,7 @@ MySQL Community Server: https://dev.mysql.com/downloads/mysql/
 - MD5: 999a9461663f3f873afe0c165316ef86
 - root@localhost: -suqL-rs*2s<
 
-Sequel Pro: http://www.sequelpro.com/
+MySQL Client: Sequel Pro: http://www.sequelpro.com/
 
 ### Trouble Shooting
 
