@@ -1,4 +1,13 @@
-# Life Cycle:
+# Task:
+
+## General Design:
+
+* Target: manager, stock symbol, balance sheet, ...
+
+* Parameters: date interval, stock symbol, state, ...
+
+## Life Cycle: 
+
 Initial → Phase 1 → Phase 2 → Final
 
 ## Phase 1: Stock Symbol Scheduler
@@ -39,8 +48,8 @@ Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled �
 
 ## Phase 2: Financial Statement Scheduler
 
-* Balance Sheet
-* Capital Increase History
+* balance sheet
+* capital increase history
 * ...
 
 ### Life Cycle (Same as Phase 1)
