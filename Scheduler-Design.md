@@ -2,7 +2,7 @@
 
 ## Stock Symbol Scheduler
 
-### Life Cycle
+### Life Cycle:
 initial -> in_crawling -> crawled -> ingesting -> ingested -> final
 
 ## Financial Statement Storing Scheduler
