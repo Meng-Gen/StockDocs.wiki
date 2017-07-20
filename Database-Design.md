@@ -9,3 +9,10 @@ MySQL Community Server: https://dev.mysql.com/downloads/mysql/
 - root@localhost: -suqL-rs*2s<
 
 Sequel Pro: http://www.sequelpro.com/
+
+### Trouble Shooting
+
+MySQL said: Your password has expired. To log in you must change it using a client that supports expired passwords.
+```$ /usr/local/mysql/bin/mysql -u root -p
+mysql> SET PASSWORD = PASSWORD('YourPassword');
+```
