@@ -1,6 +1,4 @@
-# Scheduler Design
-
-### Life Cycle:
+# Life Cycle:
 initial -> stock symbol scheduler -> financial statement scheduler -> final
 
 ## Phase 1: Stock Symbol Scheduler
