@@ -43,5 +43,5 @@ Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled �
 * Capital Increase History
 * ...
 
-### Life Cycle (same as Phase 1)
+### Life Cycle (Same as Phase 1)
 Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled → Ingesting → Ingested → Final
