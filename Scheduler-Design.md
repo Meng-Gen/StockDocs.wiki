@@ -2,12 +2,16 @@
 
 ## Stock Symbol Scheduler
 
+### Life Cycle
+initial -> in_crawling -> crawled -> ingesting -> ingested -> final
+
 ## Financial Statement Storing Scheduler
 
 * balance sheet
 * capital increase history
 * ...
 
-State Change: crawl -> parse -> store to database 
+### Life Cycle 
+crawl -> parse -> store to database 
 
 ## Analysis Scheduler
