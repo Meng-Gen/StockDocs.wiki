@@ -45,3 +45,5 @@ Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled �
 
 ### Life Cycle 
 Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled → Ingesting → Ingested → Final
+
+(Same as Phase 1)
