@@ -23,6 +23,20 @@ Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled �
     * Crawl stock symbol from web content
     * Move to the next state: crawled
 
+* Crawled:
+    * Move to the next state: ingesting
+
+* Ingesting:
+    * Assemble friendly data from web content
+    * Ingest data into the database
+    * Move to the next state: ingested
+
+* Ingested:
+    * Move to the next state: final
+
+* Final:
+    * Do nothing
+
 ## Phase 2: Financial Statement Scheduler
 
 * Balance Sheet
