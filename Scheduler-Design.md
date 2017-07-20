@@ -1,16 +1,16 @@
 # Life Cycle:
-initial -> stock symbol scheduler -> financial statement scheduler -> final
+Initial -> Phase 1 -> Phase 2 -> Final
 
 ## Phase 1: Stock Symbol Scheduler
 
 ### Life Cycle:
-initial -> crawling -> crawled -> ingesting -> ingested -> final
+Initial -> Crawling -> Crawled -> Ingesting -> Ingested -> Final
 
 ## Phase 2: Financial Statement Scheduler
 
-* balance sheet
-* capital increase history
+* Balance Sheet
+* Capital Increase History
 * ...
 
 ### Life Cycle 
-initial -> crawling -> crawled -> ingesting -> ingested -> final
+Initial -> Crawling -> Crawled -> Ingesting -> Ingested -> Final
