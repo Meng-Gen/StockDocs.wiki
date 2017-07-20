@@ -6,6 +6,10 @@ Initial → Phase 1 → Phase 2 → Final
 ### Life Cycle:
 Initial → Task Creating → Task Resuming → Ready → Crawling → Crawled → Ingesting → Ingested → Final
 
+* Task Creating: Create new tasks in the first day of each month if not exist.
+
+* Task Resuming: Resume to the safe state for later.
+
 ## Phase 2: Financial Statement Scheduler
 
 * Balance Sheet
