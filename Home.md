@@ -1,3 +1,7 @@
+### 證券代號及名稱
+- 上市: http://isin.twse.com.tw/isin/C_public.jsp?strMode=2
+- 上櫃: http://isin.twse.com.tw/isin/C_public.jsp?strMode=4
+
 ### Financial Statements Resources
 - 元大：http://www.yuanta.com.tw/pages/content/StockInfo.aspx?Node=194b9b19-0f45-4acb-8695-3aa8a52d724d
 - 國泰: https://www.cathaysec.com.tw/exclude_AL/market.aspx?btn=0-00-06
