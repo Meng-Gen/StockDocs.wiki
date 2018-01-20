@@ -16,6 +16,6 @@
 - 季表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpa/zcpa_2330.djhtm
   - Title: ```response.xpath('/html/head/title/text()').extract()```
   - 單位:百萬: ```response.xpath('//*[@id="oScrollHead"]/td/div/text()').extract()```
-  - 期別: ```response.xpath('//*[@id="oScrollMenu"]/td[1]/text()').extract()```
-  - 期別列: ```response.xpath('//*[@id="oScrollMenu"]/td/text()').extract()```
+  - 期別列: ```response.xpath('//*[@id="oMainTable"]/tr[1]/td/text()').extract()```
+  - 現金及約當現金: ```response.xpath('//*[@id="oMainTable"]/tr[1]/td/text()').extract()``` (餘類推)
 - 年表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpb/zcpb_2330.djhtm
