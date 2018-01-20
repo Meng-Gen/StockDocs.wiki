@@ -34,5 +34,5 @@ show variables like "character_set_database";
 
 ## Table details
 股票代號與名稱:
-- 上市: http://isin.twse.com.tw/isin/C_public.jsp?strMode=2
-- 上櫃: http://isin.twse.com.tw/isin/C_public.jsp?strMode=4
+- 上市(TWSE-listed): http://isin.twse.com.tw/isin/C_public.jsp?strMode=2
+- 上櫃(TPEx-listed): http://isin.twse.com.tw/isin/C_public.jsp?strMode=4
