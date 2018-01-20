@@ -31,6 +31,11 @@ USE `stockcats`;
 show variables like "collation_database";
 show variables like "character_set_database";
 ```
+## Grant Permission
+```
+CREATE USER 'stockcat'@'localhost' IDENTIFIED BY 'stockcat';
+GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, DROP ON *.* TO 'stockcat'@'localhost';
+```
 
 ## Table details
 
