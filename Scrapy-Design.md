@@ -1,2 +1,3 @@
 ## Setup
-- Download: https://scrapy.org/
+- scrapy: pip install scrapy
+- service_identity: pip install service_identity --force --upgrade
