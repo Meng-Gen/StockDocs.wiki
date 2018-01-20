@@ -4,3 +4,14 @@
   - ```export PATH=$PATH:/usr/local/mysql/bin```
   - ```sudo pip install mysql-python```
 - service_identity: ```pip install service_identity --force --upgrade```
+
+## Crawler Details
+
+### 股票代號與名稱:
+- 上市(TWSE-listed): http://isin.twse.com.tw/isin/C_public.jsp?strMode=2
+- 上櫃(TPEx-listed): http://isin.twse.com.tw/isin/C_public.jsp?strMode=4
+
+### 資產負債表: (以台積電為例)
+- 季表簡表、年表簡表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcp/zcp_2330.djhtm
+- 季表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpa/zcpa_2330.djhtm
+- 年表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpb/zcpb_2330.djhtm
