@@ -13,6 +13,10 @@
 
 ### 資產負債表: (以台積電為例)
 - 季表簡表、年表簡表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcp/zcp_2330.djhtm
+  - Title: ```response.xpath('/html/head/title/text()').extract()```
+    - 期別列: ```response.xpath('//*[@id="SysJustIFRAMEDIV"]/table/tr[2]/td[2]/table[1]/tr[1]/td/table/tr/td/table/tr[1]/td').extract()```
+  - 季表簡表:
+  - 年表簡表:
 - 季表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpa/zcpa_2330.djhtm
   - Title: ```response.xpath('/html/head/title/text()').extract()```
   - 單位:百萬: ```response.xpath('//*[@id="oScrollHead"]/td/div/text()').extract()```
