@@ -18,5 +18,5 @@
   - 單位:百萬: ```response.xpath('//*[@id="oScrollHead"]/td/div/text()').extract()```
   - 期別列: ```response.xpath('//*[@id="oMainTable"]/tr[1]/td/text()').extract()```
   - 現金及約當現金: ```response.xpath('//*[@id="oMainTable"]/tr[1]/td/text()').extract()``` 
-  - (餘類推，列數個數為 ```len(response.xpath('//*[@id="oMainTable"]/tr'))```)
+  - 餘類推，列數個數為 ```len(response.xpath('//*[@id="oMainTable"]/tr'))```
 - 年表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpb/zcpb_2330.djhtm
