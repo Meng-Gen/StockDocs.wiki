@@ -21,6 +21,7 @@
     - 餘類推，列數個數為 ```len(response.xpath('//*[@id="SysJustIFRAMEDIV"]/table/tr[2]/td[2]/table[1]/tr[1]/td/table/tr/td/table/tr'))```
   - 年表簡表:
     - 期別列: ```response.xpath('//*[@id="SysJustIFRAMEDIV"]/table/tr[2]/td[2]/table[1]/tr[2]/td/table/tr/td/table/tr[1]/td').extract()```
+  - 表尾出現台灣證券交易所、證券櫃檯買賣中心網址: ```response.xpath('//*[@id="SysJustIFRAMEDIV"]/table/tr[2]/td[2]/table[2]/tr/td/a/@href').extract()```
 - 季表(合併報表): http://jdata.yuanta.com.tw/z/zc/zcp/zcpa/zcpa_2330.djhtm
   - Title: ```response.xpath('/html/head/title/text()').extract()```
   - 單位:百萬: ```response.xpath('//*[@id="oScrollHead"]/td/div/text()').extract()```
